@@ -12,6 +12,8 @@
 
 [二战南大CS初试经验贴 by 殷大昆不会数据结构](https://github.com/nju-kaoyan/nju_cs_20/wiki/%E4%BA%8C%E6%88%98%E5%8D%97%E5%A4%A7CS%E5%88%9D%E8%AF%95%E7%BB%8F%E9%AA%8C%E8%B4%B4-by-%E6%AE%B7%E5%A4%A7%E6%98%86%E4%B8%8D%E4%BC%9A%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
 
+[南大CS初试专硕经验帖 by 逝光](https://github.com/nju-kaoyan/nju_cs_20/blob/master/%E5%8D%97%E5%A4%A7CS%E5%88%9D%E8%AF%95%E4%B8%93%E7%A1%95%E7%BB%8F%E9%AA%8C%E5%B8%96.md)
+
 [怎么找导师by咸鱼](https://github.com/nju-kaoyan/nju_csai_kaoyan/wiki/%E6%80%8E%E4%B9%88%E6%89%BE%E5%AF%BC%E5%B8%88by%E5%92%B8%E9%B1%BC)
 
 试题回忆&经验贴交流群：495415928
