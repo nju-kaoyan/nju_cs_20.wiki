@@ -9,3 +9,5 @@
 [怎么找导师by咸鱼](https://github.com/nju-kaoyan/nju_csai_kaoyan/wiki/%E6%80%8E%E4%B9%88%E6%89%BE%E5%AF%BC%E5%B8%88by%E5%92%B8%E9%B1%BC)
 
 试题回忆&经验贴交流群：495415928
+
+大家可以发到别的地方给我个链接就行了，也可以直接把文档给我
