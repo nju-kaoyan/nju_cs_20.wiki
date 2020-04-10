@@ -16,6 +16,8 @@
 
 [CS学硕初试经验帖 by 白衬衫也会泛黄](https://github.com/nju-kaoyan/nju_cs_20/blob/master/20CS%E5%AD%A6%E7%A1%95%E5%88%9D%E8%AF%95%E7%BB%8F%E9%AA%8C%E5%B8%96.pdf)
 
+[双非一战南大402分 by 雕哥](https://github.com/nju-kaoyan/nju_cs_20/blob/master/%E9%9B%95%E5%93%A5%E7%BB%8F%E9%AA%8C%E8%B4%B4.pdf)
+
 [怎么找导师by咸鱼](https://github.com/nju-kaoyan/nju_csai_kaoyan/wiki/%E6%80%8E%E4%B9%88%E6%89%BE%E5%AF%BC%E5%B8%88by%E5%92%B8%E9%B1%BC)
 
 试题回忆&经验贴交流群：495415928
