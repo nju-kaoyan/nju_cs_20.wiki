@@ -14,9 +14,13 @@
 
 [南大CS初试专硕经验帖 by 逝光](https://github.com/nju-kaoyan/nju_cs_20/blob/master/%E5%8D%97%E5%A4%A7CS%E5%88%9D%E8%AF%95%E4%B8%93%E7%A1%95%E7%BB%8F%E9%AA%8C%E5%B8%96.md)
 
+[CS学硕初试经验帖 by 白衬衫也会泛黄](https://github.com/nju-kaoyan/nju_cs_20/blob/master/20CS%E5%AD%A6%E7%A1%95%E5%88%9D%E8%AF%95%E7%BB%8F%E9%AA%8C%E5%B8%96.pdf)
+
 [怎么找导师by咸鱼](https://github.com/nju-kaoyan/nju_csai_kaoyan/wiki/%E6%80%8E%E4%B9%88%E6%89%BE%E5%AF%BC%E5%B8%88by%E5%92%B8%E9%B1%BC)
 
 试题回忆&经验贴交流群：495415928
+
+有可能pdf文件因为网络问题无法直接预览，需要下载下来看
 
 [如何参与贡献及管理](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE%E5%8F%8A%E7%AE%A1%E7%90%86)
 
