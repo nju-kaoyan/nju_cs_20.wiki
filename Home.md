@@ -18,6 +18,10 @@
 
 [双非一战南大402分 by 雕哥](https://github.com/nju-kaoyan/nju_cs_20/blob/master/%E9%9B%95%E5%93%A5%E7%BB%8F%E9%AA%8C%E8%B4%B4.pdf)
 
+[双非二战南大经验贴 by flying](https://github.com/nju-kaoyan/nju_cs_20/wiki/%E5%8F%8C%E9%9D%9E%E4%BA%8C%E6%88%98%E5%8D%97%E5%A4%A7%E7%BB%8F%E9%AA%8C%E8%B4%B4-by-flying)
+
+[初试368经验帖 by Archangel](https://github.com/nju-kaoyan/nju_cs_20/wiki/%E5%88%9D%E8%AF%95368%E7%BB%8F%E9%AA%8C%E5%B8%96--by-Archangel)
+
 [怎么找导师by咸鱼](https://github.com/nju-kaoyan/nju_csai_kaoyan/wiki/%E6%80%8E%E4%B9%88%E6%89%BE%E5%AF%BC%E5%B8%88by%E5%92%B8%E9%B1%BC)
 
 试题回忆&经验贴交流群：495415928
