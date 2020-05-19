@@ -28,6 +28,8 @@
 
 [怎么找导师by咸鱼](https://github.com/nju-kaoyan/nju_csai_kaoyan/wiki/%E6%80%8E%E4%B9%88%E6%89%BE%E5%AF%BC%E5%B8%88by%E5%92%B8%E9%B1%BC)
 
+[如何评估导师的学术水平 by 咸鱼](https://github.com/nju-kaoyan/nju_cs_20/wiki/%E5%A6%82%E4%BD%95%E8%AF%84%E4%BC%B0%E5%AF%BC%E5%B8%88%E7%9A%84%E5%AD%A6%E6%9C%AF%E6%B0%B4%E5%B9%B3-by-%E5%92%B8%E9%B1%BC)
+
 试题回忆&经验贴交流群：495415928
 
 有可能pdf文件因为网络问题无法直接预览，需要下载下来看
