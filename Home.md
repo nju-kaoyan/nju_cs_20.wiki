@@ -22,7 +22,7 @@
 
 [初试368经验帖 by Archangel](https://github.com/nju-kaoyan/nju_cs_20/wiki/%E5%88%9D%E8%AF%95368%E7%BB%8F%E9%AA%8C%E5%B8%96--by-Archangel)
 
-[坤哥复试经验贴 by殷大坤不会数据结构](https://github.com/nju-kaoyan/nju_cs_20/blob/master/%E5%9D%A4%E5%93%A5%E5%A4%8D%E8%AF%95%E7%BB%8F%E9%AA%8C%E8%B4%B4)
+[坤哥复试经验贴 by殷大坤不会数据结构](https://zhuanlan.zhihu.com/p/142178844)
 
 ---
 
