@@ -24,6 +24,8 @@
 
 [坤哥复试经验贴 by殷大坤不会数据结构](https://zhuanlan.zhihu.com/p/142178844)
 
+[工作2年二战跨考南大cs学硕经验教训By最佳工具人](https://github.com/nju-kaoyan/nju_cs_20/blob/master/%E5%B7%A5%E4%BD%9C2%E5%B9%B4%E4%BA%8C%E6%88%98%E8%B7%A8%E8%80%83%E5%8D%97%E5%A4%A7cs%E5%AD%A6%E7%A1%95%E7%BB%8F%E9%AA%8C%E6%95%99%E8%AE%ADBy%E6%9C%80%E4%BD%B3%E5%B7%A5%E5%85%B7%E4%BA%BA.pdf)
+
 ---
 
 [怎么找导师by咸鱼](https://github.com/nju-kaoyan/nju_csai_kaoyan/wiki/%E6%80%8E%E4%B9%88%E6%89%BE%E5%AF%BC%E5%B8%88by%E5%92%B8%E9%B1%BC)
