@@ -28,6 +28,10 @@
 
 [wZuck教训帖 by wZuck](https://github.com/nju-kaoyan/nju_cs_20/blob/master/wZuck%E6%95%99%E8%AE%AD%E5%B8%96.md)
 
+[xxcai经验贴](https://github.com/nju-kaoyan/nju_cs_20/blob/master/xccai%E7%BB%8F%E9%AA%8C%E8%B4%B4.pdf)
+
+
+
 ---
 
 [怎么找导师by咸鱼](https://github.com/nju-kaoyan/nju_csai_kaoyan/wiki/%E6%80%8E%E4%B9%88%E6%89%BE%E5%AF%BC%E5%B8%88by%E5%92%B8%E9%B1%BC)
