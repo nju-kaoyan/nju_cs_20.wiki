@@ -30,7 +30,7 @@
 
 [xxcai经验贴](https://github.com/nju-kaoyan/nju_cs_20/blob/master/xccai%E7%BB%8F%E9%AA%8C%E8%B4%B4.pdf)
 
-
+[Monster复试经验贴](https://github.com/nju-kaoyan/nju_cs_20/blob/master/monster%E5%A4%8D%E8%AF%95%E7%BB%8F%E9%AA%8C%E8%B4%B4.md)
 
 ---
 
