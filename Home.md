@@ -32,6 +32,8 @@
 
 [Monster复试经验贴](https://github.com/nju-kaoyan/nju_cs_20/blob/master/monster%E5%A4%8D%E8%AF%95%E7%BB%8F%E9%AA%8C%E8%B4%B4.md)
 
+[经验贴 by半瓶神仙醋](https://github.com/nju-kaoyan/nju_cs_20/blob/master/%E5%8D%8A%E7%93%B6%E7%A5%9E%E4%BB%99%E9%86%8B.txt)
+
 ---
 
 [怎么找导师by咸鱼](https://github.com/nju-kaoyan/nju_csai_kaoyan/wiki/%E6%80%8E%E4%B9%88%E6%89%BE%E5%AF%BC%E5%B8%88by%E5%92%B8%E9%B1%BC)
