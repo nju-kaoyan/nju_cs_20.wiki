@@ -4,7 +4,7 @@
 
 [南京大学CS2020初试解答](https://github.com/nju-kaoyan/nju_cs_20/wiki/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%AD%A6CS2020%E5%88%9D%E8%AF%95%E8%A7%A3%E7%AD%94)
 
-##真题答案
+## 真题答案
 [17-19真题答案 by悟哥](https://github.com/nju-kaoyan/nju_cs_20/tree/master/17-19%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88)
 
 
