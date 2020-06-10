@@ -38,6 +38,8 @@
 
 [经验贴 by半瓶神仙醋](https://github.com/nju-kaoyan/nju_cs_20/blob/master/%E5%8D%8A%E7%93%B6%E7%A5%9E%E4%BB%99%E9%86%8B.pdf)
 
+[大黄鸭的教训帖 by大黄鸭](https://github.com/nju-kaoyan/nju_cs_20/blob/master/%E5%A4%A7%E9%BB%84%E9%B8%AD%E7%9A%84%E6%95%99%E8%AE%AD.md)
+
 ---
 
 [怎么找导师by咸鱼](https://github.com/nju-kaoyan/nju_csai_kaoyan/wiki/%E6%80%8E%E4%B9%88%E6%89%BE%E5%AF%BC%E5%B8%88by%E5%92%B8%E9%B1%BC)
