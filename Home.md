@@ -7,7 +7,7 @@
 ## 真题答案
 [17-19真题答案 by悟哥](https://github.com/nju-kaoyan/nju_cs_20/tree/master/17-19%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88)
 
-## [常见问题汇总](https://github.com/nju-kaoyan/nju_cs_20/blob/master/FAQ.md)
+## [常见问题汇总](https://github.com/nju-kaoyan/nju_cs_20/blob/master/FAQ.pdf)
 
 ## 经验贴
 
